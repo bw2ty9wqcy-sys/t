@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="th">
+    <head>
+        <title>Lean about HTML CSS JS</title>
+        <style>
+            body {
+                background: linear-gradient(to bottom,black 10%, #000066);
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+            }
+            nav {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-top: -20px;
+                font-family: Arial, Roboto;
+                height: 80px;
+                padding: 0 8%;
+            }
+            nav a {
+                text-decoration: none;
+                font-size: 15px;
+                color: grey;
+                margin-left: 10px;
+            }
+            .main {
+                margin-top: 100px;
+                margin-left: 100px;
+                font-family: Arial, Roboto;
+            }
+            .title {
+                font-size: 20px;
+                color: blue;
+            }
+            h1 {
+                color: white;
+            }
+            h2 {
+                color: white;
+                font-size: 72px;
+                margin-top: -7px;
+            }
+            .btn {
+                display: inline-block;
+                padding: 16px 30px;
+                background: #2878ed;
+                color: white;
+                text-decoration: none;
+                border-radius: 10px;
+                transition: .3s;
+            }
+            .btn:hover {
+                background: #336699;
+                transform: translateY(-4px);
+            }
+        </style>
+    </head>
+    <body>
+        <nav>
+            <div class="namebrand">
+                <h1>My Brand.</h1>
+            </div>
+            <div>
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </div>
+        </nav>
+        <div class="all">
+            <section class="main">
+                <div class="main-t">
+                    <div class="title">Welcome to my website</div>
+                    <h2>Hello </h2>
+                </div>
+                <a href="#" class="btn">Explore More</a>
+            </section>
+        </div>
+    </body>
+</html>
